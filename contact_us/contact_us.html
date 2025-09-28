@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Major+Mono+Display&display=swap" rel="stylesheet">
+    <title>Contact Us - NexGen</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <script src="script.js"></script>
+    <header class="head">
+        <h2 class="logo">NG</h2>
+        <div class="contact">
+            <p>Contact Us:</p>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+    </header>
+    <div class="nav-bar">
+        <a href="#" class="logo-full">NexGen</a>
+        <nav class="nav">
+            <a href="/index.html">Home</a>
+            <a href="../services/services.html">Services</a>
+            <a href="../projects/projects.html">Projects</a>
+            <a href="#">About Us</a>
+            <a href="contact_us.html">Contact Us</a>
+            <button class="btn-getquote" id="btn-getquote">Get Quote</button>
+        </nav>
+        <nav class="nav-mobile">
+            <button onclick=hideSidebar() class="close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <a href="/index.html">Home</a>
+            <a href="../services/services.html">Services</a>
+            <a href="../projects/projects.html">Projects</a>
+            <a href="#">About Us</a>
+            <a href="contact_us.html">Contact Us</a>
+        </nav>
+        <button onclick=showSidebar() class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+    </div>
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Let's Get Your IT Moving - Seamlessly.</h2>
+            <p>Whether you're relocating your office, upgrading your infrastructure, or setting up from scratch - our experts are just a message away.</p>
+        </div>
+        <div class="chat-icon">
+            <i class="fa-regular fa-comments"></i>
+        </div>
+    </section>
+    <section class="contactform">
+        <div class="contactinfo">
+            <p id="p">We're here to Help!</p>
+            <h2 id="h2">Get in Touch</h2>
+            <div class="tag">
+                <p>Have a question? Need a quote? Want to discuss a custom IT setup?</p>
+                <p>We're here to help with prompt, professional, and personal support. Fill out the form or reach us through any of the channels below - we'll respond within 24 hours.</p>
+            </div>
+            <div class="ctc">
+                <i class="fa-solid fa-envelope"></i>
+                <div class="ctcdetail">
+                    <p>Email</p>
+                    <h2>support@nexgenn.uk</h2>
+                </div>
+            </div>
+            <div class="ctc">
+                <i class="fa-solid fa-phone-volume"></i>
+                <div class="ctcdetail">
+                    <p>Phone Number</p>
+                    <h2>+44 123 456 7890</h2>
+                </div>
+            </div>
+        </div>
+        <div class="form" id="form">
+            <form action="#">
+                <div class="inputbox">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" class="input" required>
+                </div>
+                <div class="inputbox">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="input" required>
+                </div>
+                <div class="inputbox">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" class="input" required>
+                </div>
+                <div class="inputbox">
+                    <label for="message">Message</label>
+                    <textarea id="message" class="input" required></textarea>
+                </div>
+                <div class="inputbox">
+                    <input type="submit" value="Submit" id="btn-submit">
+                </div>
+            </form>
+        </div>
+    </section>
+    <section class="location">
+        <h2>Visit Us Here</h2>
+        <div class="loc">Google Maps Location will be updated</div>
+    </section>
+    <div class="footer">
+        <div class="copyright">Copyright - 2025 NexGen - All Rights Reserved</div>
+    </div>
+</body>
+</html>

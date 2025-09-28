@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Major+Mono+Display&display=swap" rel="stylesheet">
+    <title>Services - NexGen - Office Relocation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <script src="script.js"></script>
+    <header class="head">
+        <h2 class="logo">NG</h2>
+        <div class="contact">
+            <p>Contact Us:</p>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+    </header>
+    <div class="nav-bar">
+        <a href="#" class="logo-full">NexGen</a>
+        <nav class="nav">
+            <a href="/index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="../projects/projects.html">Projects</a>
+            <a href="#">About Us</a>
+            <a href="../contact_us/contact_us.html">Contact Us</a>
+            <button class="btn-getquote" data-link="/contact_us/contact_us.html">Get Quote</button>
+        </nav>
+        <nav class="nav-mobile">
+            <button onclick=hideSidebar() class="close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <a href="/index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="../projects/projects.html">Projects</a>
+            <a href="#">About Us</a>
+            <a href="../contact_us/contact_us.html">Contact Us</a>
+        </nav>
+        <button onclick=showSidebar() class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+    </div>
+    <div class="hero">
+        <div class="title">
+            <h4>Our</h4>
+            <h1>Services</h1>
+            <div class="services-tag">
+                <p>Comprehensive IT relocation , setup, and support-built for modern workplaces.</p>
+                <p>From hardware to networks, we ensure seamless transitions and smarter infrastructure.</p>
+            </div>
+        </div>
+        <div class="hero-pic">
+            <img src="./images/combine.png" alt="hero-pic">
+        </div>
+    </div>
+    <div class="services-details">
+        <div class="detail-1">
+            <div class="image">
+                <img src="./images/relocation.png" alt="reloaction">
+            </div>
+            <div class="detail-info1">
+                <h2 class="h2">Office Relocation Support</h2>
+                <p id="p">From meticulous packing to precise reinstallation, our relocation services ensures your IT systems-servers, workstations, peripheral-are moved securely and reconnected to spec. We minimize downtime so your operation keep running smoothly. </p>
+            </div>
+        </div>
+        <div class="detail-2">
+            <div class="image">
+                <img src="./images/hardware.png" alt="hardware">
+            </div>
+            <div class="detail-info2">
+                <h2 class="h2">Hardware Installation & Maintenance</h2>
+                <p id="p">Need setups built from scratch or issues fixed post-move? We assemble, install, and configure desktops, laptops, printers, projectors, and more—with organized cabling, functionality checks, and swift troubleshooting.</p>
+            </div>
+        </div>
+        <div class="detail-3">
+            <div class="image">
+                <img src="./images/network.jpg" alt="network">
+            </div>
+            <div class="detail-info3">
+                <h2 class="h2">Networking & System Setup</h2>
+                <p id="p">Our team designs and configures reliable, secure networks (LAN, WAN, VPN), including routers, switches, and access points. We handle IP assignments, subnetting, and essential security basics to keep your network robust.</p>
+            </div>
+        </div>
+        <div class="detail-4">
+            <div class="image">
+                <img src="./images/software.jpg" alt="software">
+            </div>
+            <div class="detail-info4">
+                <h2 class="h2">Software Deployment & Configuration</h2>
+                <p id="p">Whether you're rolling out Windows, macOS, Linux, or specialized educational/business apps, we handle installation, configuration, and optimization—tailoring environments to your users and workflows.</p>
+            </div>
+        </div>
+        <div class="detail-5">
+            <div class="image">
+                <img src="./images/diskless.jpg" alt="diskless">
+            </div>
+            <div class="detail-info5">
+                <h2 class="h2">Diskless Computing Solutions</h2>
+                <p id="p">Ideal for schools and businesses alike: eliminate the need for hard drives with centralized booting from a server. It’s cost-efficient, easy to maintain, and ensures high performance across workstations.</p>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="tagline">
+            <h2 class="tag h2">Ready to streamline your IT setup or Relocation</h2>
+            <p id="tag-p">Let Nexgen handle the heavy lifting-reach out today for a custom qoute or free consultation.</p>
+            <button class="btn-getquote tag-btn" data-link="/contact_us/contact_us.html">Get a Quote</button>
+        </div>
+        <div class="copyright">Copyright &copy; 2025 NexGen - All Rights Reserved</div>
+    </div>
+</body>
+</html>
